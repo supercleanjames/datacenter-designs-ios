@@ -1,0 +1,65 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		BB00000100000000000000CA /* DataCenterDesignsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000001000000000000007A /* DataCenterDesignsApp.swift */; };
+		BB00000100000000000000CB /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000001000000000000008A /* ContentView.swift */; };
+		BB00000100000000000000CC /* WebView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000001000000000000009A /* WebView.swift */; };
+		BB00000100000000000000CD /* DesignsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB00000100000000000000AA /* DesignsView.swift */; };
+		BB00000100000000000000CE /* FeaturedView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB00000100000000000000AB /* FeaturedView.swift */; };
+		BB00000100000000000000CF /* ShopView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB00000100000000000000AC /* ShopView.swift */; };
+		BB00000100000000000000D0 /* AboutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB00000100000000000000AD /* AboutView.swift */; };
+		BB00000100000000000000D1 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BB00000100000000000000AF /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		BB000001000000000000007A /* DataCenterDesignsApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataCenterDesignsApp.swift; sourceTree = "<group>"; };
+		BB000001000000000000008A /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		BB000001000000000000009A /* WebView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebView.swift; sourceTree = "<group>"; };
+		BB00000100000000000000AA /* DesignsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignsView.swift; sourceTree = "<group>"; };
+		BB00000100000000000000AB /* FeaturedView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeaturedView.swift; sourceTree = "<group>"; };
+		BB00000100000000000000AC /* ShopView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShopView.swift; sourceTree = "<group>"; };
+		BB00000100000000000000AD /* AboutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutView.swift; sourceTree = "<group>"; };
+		BB00000100000000000000AE /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		BB00000100000000000000AF /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		BB00000100000000000000FA /* DataCenterDesigns.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DataCenterDesigns.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		BB00000100000000000000BC /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+/* Begin PBXGroup section */
+		BB000001000000000000002A = {isa = PBXGroup; children = (BB000001000000000000003A /* DataCenterDesigns */, BB000001000000000000005A /* Products */); sourceTree = "<group>"; };
+		BB000001000000000000003A /* DataCenterDesigns */ = {isa = PBXGroup; children = (BB000001000000000000007A /* DataCenterDesignsApp.swift */, BB000001000000000000008A /* ContentView.swift */, BB000001000000000000004A /* Views */, BB00000100000000000000AE /* Info.plist */, BB00000100000000000000AF /* Assets.xcassets */); path = DataCenterDesigns; sourceTree = "<group>"; };
+		BB000001000000000000004A /* Views */ = {isa = PBXGroup; children = (BB000001000000000000009A /* WebView.swift */, BB00000100000000000000AA /* DesignsView.swift */, BB00000100000000000000AB /* FeaturedView.swift */, BB00000100000000000000AC /* ShopView.swift */, BB00000100000000000000AD /* AboutView.swift */); path = Views; sourceTree = "<group>"; };
+		BB000001000000000000005A /* Products */ = {isa = PBXGroup; children = (BB00000100000000000000FA /* DataCenterDesigns.app */); name = Products; sourceTree = "<group>"; };
+/* End PBXGroup section */
+/* Begin PBXNativeTarget section */
+		BB000001000000000000006A /* DataCenterDesigns */ = {isa = PBXNativeTarget; buildConfigurationList = BB00000100000000000000ED /* Build configuration list for PBXNativeTarget "DataCenterDesigns" */; buildPhases = (BB00000100000000000000BA /* Sources */, BB00000100000000000000BC /* Frameworks */, BB00000100000000000000BB /* Resources */); buildRules = (); dependencies = (); name = DataCenterDesigns; productName = DataCenterDesigns; productReference = BB00000100000000000000FA /* DataCenterDesigns.app */; productType = "com.apple.product-type.application"; };
+/* End PBXNativeTarget section */
+/* Begin PBXProject section */
+		BB000001000000000000001A /* Project object */ = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastSwiftUpdateCheck = 1500; LastUpgradeCheck = 1500; TargetAttributes = {BB000001000000000000006A = {CreatedOnToolsVersion = 15.0;};};}; buildConfigurationList = BB00000100000000000000EC /* Build configuration list for PBXProject "DataCenterDesigns" */; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base); mainGroup = BB000001000000000000002A; productRefGroup = BB000001000000000000005A; projectDirPath = ""; projectRoot = ""; targets = (BB000001000000000000006A /* DataCenterDesigns */); };
+/* End PBXProject section */
+/* Begin PBXResourcesBuildPhase section */
+		BB00000100000000000000BB /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (BB00000100000000000000D1 /* Assets.xcassets in Resources */); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+/* Begin PBXSourcesBuildPhase section */
+		BB00000100000000000000BA /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (BB00000100000000000000CA /* DataCenterDesignsApp.swift in Sources */, BB00000100000000000000CB /* ContentView.swift in Sources */, BB00000100000000000000CC /* WebView.swift in Sources */, BB00000100000000000000CD /* DesignsView.swift in Sources */, BB00000100000000000000CE /* FeaturedView.swift in Sources */, BB00000100000000000000CF /* ShopView.swift in Sources */, BB00000100000000000000D0 /* AboutView.swift in Sources */); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXSourcesBuildPhase section */
+/* Begin XCBuildConfiguration section */
+		BB00000100000000000000EA /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; CLANG_ENABLE_OBJC_ARC = YES; DEBUG_INFORMATION_FORMAT = dwarf; GCC_PREPROCESSOR_DEFINITIONS = ("DEBUG=1", "$(inherited)"); SDKROOT = iphoneos; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; }; name = Debug; };
+		BB00000100000000000000EB /* Release */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; CLANG_ENABLE_OBJC_ARC = YES; DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym"; SDKROOT = iphoneos; SWIFT_COMPILATION_MODE = wholemodule; }; name = Release; };
+		BB00000100000000000000EE /* Target Debug */ = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; DEVELOPMENT_TEAM = ""; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = DataCenterDesigns/Info.plist; IPHONEOS_DEPLOYMENT_TARGET = 16.0; MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = com.datacenter.designs; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_VERSION = 5.9; TARGETED_DEVICE_FAMILY = "1,2"; }; name = Debug; };
+		BB00000100000000000000EF /* Target Release */ = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; DEVELOPMENT_TEAM = ""; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = DataCenterDesigns/Info.plist; IPHONEOS_DEPLOYMENT_TARGET = 16.0; MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = com.datacenter.designs; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_VERSION = 5.9; TARGETED_DEVICE_FAMILY = "1,2"; }; name = Release; };
+/* End XCBuildConfiguration section */
+/* Begin XCConfigurationList section */
+		BB00000100000000000000EC /* Build configuration list for PBXProject "DataCenterDesigns" */ = {isa = XCConfigurationList; buildConfigurations = (BB00000100000000000000EA /* Debug */, BB00000100000000000000EB /* Release */); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		BB00000100000000000000ED /* Build configuration list for PBXNativeTarget "DataCenterDesigns" */ = {isa = XCConfigurationList; buildConfigurations = (BB00000100000000000000EE /* Debug */, BB00000100000000000000EF /* Release */); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+	};
+	rootObject = BB000001000000000000001A /* Project object */;
+}

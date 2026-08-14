@@ -1,0 +1,20 @@
+workflows:
+  ios-workflow:
+    name: DataCenter Designs iOS
+    max_build_duration: 60
+    environment:
+      xcode: latest
+      vars:
+        BUNDLE_ID: com.datacenter.designs
+    scripts:
+      - name: Build unsigned iOS app
+        script: |
+          xcodebuild build \
+            -project DataCenterDesigns.xcodeproj \
+            -scheme DataCenterDesigns \
+            -sdk iphoneos \
+            -configuration Release \
+            CODE_SIGNING_ALLOWED=NO
+    artifacts:
+      - build/ios/**/*.ipa
+      - /tmp/xcodebuild_logs/*.log
