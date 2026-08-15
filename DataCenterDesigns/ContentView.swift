@@ -4,25 +4,15 @@ struct ContentView: View {
     var body: some View {
         TabView {
             DesignsView()
-                .tabItem { Label("Designs", systemImage: "building.2") }
-
+                .tabItem { Label("Designs", systemImage: "doc.richtext.fill") }
             ShopView()
-                .tabItem { Label("Shop", systemImage: "cart") }
-
+                .tabItem { Label("Shop", systemImage: "bag.fill") }
             FeaturedView()
-                .tabItem { Label("Featured", systemImage: "ruler") }
-
+                .tabItem { Label("Featured", systemImage: "star.fill") }
             AboutView()
-                .tabItem { Label("About", systemImage: "info.circle") }
+                .tabItem { Label("About", systemImage: "info.circle.fill") }
         }
-        .tint(.accentBlue)
+        .accentColor(.blue)
+        .preferredColorScheme(.dark)
     }
 }
-
-extension Color {
-    static let appBackground = Color(red: 13 / 255, green: 17 / 255, blue: 23 / 255)
-    static let accentBlue = Color(red: 0 / 255, green: 136 / 255, blue: 255 / 255)
-    static let steelSilver = Color(red: 192 / 255, green: 192 / 255, blue: 192 / 255)
-}
-
-#Preview { ContentView() }

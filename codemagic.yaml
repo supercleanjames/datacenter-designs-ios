@@ -1,20 +1,47 @@
 workflows:
-  ios-workflow:
-    name: DataCenter Designs iOS
+  datacenter-designs-ios:
+    name: DataCenter Designs iOS - TestFlight
     max_build_duration: 60
+    instance_type: mac_mini_m1
+    integrations:
+      app_store_connect: codemagic_api_key
     environment:
-      xcode: latest
+      ios_signing:
+        distribution_type: app_store
+        bundle_identifier: com.datacenter.designs
       vars:
         BUNDLE_ID: com.datacenter.designs
+        XCODE_WORKSPACE: DataCenterDesigns.xcodeproj
+        XCODE_SCHEME: DataCenterDesigns
     scripts:
-      - name: Build unsigned iOS app
+      - name: Set Xcode version
+        script: xcode-select -p
+      - name: Install pods (if any)
         script: |
-          xcodebuild build \
+          if [ -f Podfile ]; then pod install; fi
+      - name: Build and archive
+        script: |
+          xcodebuild \
             -project DataCenterDesigns.xcodeproj \
             -scheme DataCenterDesigns \
-            -sdk iphoneos \
             -configuration Release \
-            CODE_SIGNING_ALLOWED=NO
+            -archivePath build/DataCenterDesigns.xcarchive \
+            archive \
+            CODE_SIGN_STYLE=Automatic \
+            DEVELOPMENT_TEAM=$CM_TEAM_ID
+      - name: Export IPA
+        script: |
+          xcodebuild \
+            -exportArchive \
+            -archivePath build/DataCenterDesigns.xcarchive \
+            -exportOptionsPlist exportOptions.plist \
+            -exportPath build/ipa
     artifacts:
-      - build/ios/**/*.ipa
+      - build/ipa/*.ipa
       - /tmp/xcodebuild_logs/*.log
+    publishing:
+      app_store_connect:
+        auth: integration
+        submit_to_testflight: true
+        beta_groups:
+          - "External Testers"
