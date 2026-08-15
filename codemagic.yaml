@@ -8,9 +8,9 @@ workflows:
     environment:
       ios_signing:
         distribution_type: app_store
-        bundle_identifier: com.datacenter.designs
+        bundle_identifier: com.jrwtech.datacenterdesigns
       vars:
-        BUNDLE_ID: com.datacenter.designs
+        BUNDLE_ID: com.jrwtech.datacenterdesigns
         XCODE_WORKSPACE: DataCenterDesigns.xcodeproj
         XCODE_SCHEME: DataCenterDesigns
     scripts:
