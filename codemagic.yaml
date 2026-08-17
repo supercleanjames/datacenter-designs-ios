@@ -6,13 +6,11 @@ workflows:
     integrations:
       app_store_connect: Codemagic iOS Builds
     environment:
-      ios_signing:
-        distribution_type: app_store
-        bundle_identifier: com.jrwtech.datacenterdesigns
       vars:
         BUNDLE_ID: com.jrwtech.datacenterdesigns
-        XCODE_WORKSPACE: DataCenterDesigns.xcodeproj
+        XCODE_PROJECT: DataCenterDesigns.xcodeproj
         XCODE_SCHEME: DataCenterDesigns
+        CM_TEAM_ID: JPS5HW9782
     scripts:
       - name: Set Xcode version
         script: xcode-select -p
@@ -45,3 +43,4 @@ workflows:
         submit_to_testflight: true
         beta_groups:
           - "External Testers"
+
