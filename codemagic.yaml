@@ -6,6 +6,9 @@ workflows:
     integrations:
       app_store_connect: Codemagic iOS Builds
     environment:
+      ios_signing:
+        distribution_type: app_store
+        bundle_identifier: com.jrwtech.datacenterdesigns
       vars:
         BUNDLE_ID: com.jrwtech.datacenterdesigns
         XCODE_PROJECT: DataCenterDesigns.xcodeproj
@@ -20,8 +23,8 @@ workflows:
       - name: Build and archive
         script: |
           xcodebuild \
-            -project DataCenterDesigns.xcodeproj \
-            -scheme DataCenterDesigns \
+            -project "$XCODE_PROJECT" \
+            -scheme "$XCODE_SCHEME" \
             -configuration Release \
             -archivePath build/DataCenterDesigns.xcarchive \
             archive \
@@ -42,5 +45,5 @@ workflows:
         auth: integration
         submit_to_testflight: true
         beta_groups:
-          - "External Testers"
+          - External Testers
 
