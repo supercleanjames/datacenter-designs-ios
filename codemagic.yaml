@@ -14,9 +14,18 @@ workflows:
         XCODE_PROJECT: DataCenterDesigns.xcodeproj
         XCODE_SCHEME: DataCenterDesigns
         CM_TEAM_ID: JPS5HW9782
+        DERIVED_DATA: /tmp/derived_data_dc
     scripts:
       - name: Set Xcode version
         script: xcode-select -p
+      - name: Clean build
+        script: |
+          xcodebuild clean \
+            -project "$XCODE_PROJECT" \
+            -scheme "$XCODE_SCHEME" \
+            -configuration Release \
+            -sdk iphoneos \
+            -derivedDataPath "$DERIVED_DATA" || true
       - name: Install pods (if any)
         script: |
           if [ -f Podfile ]; then pod install; fi
@@ -27,6 +36,7 @@ workflows:
             -scheme "$XCODE_SCHEME" \
             -configuration Release \
             -archivePath build/DataCenterDesigns.xcarchive \
+            -derivedDataPath "$DERIVED_DATA" \
             -sdk iphoneos \
             archive \
             CODE_SIGN_STYLE=Manual \
@@ -34,7 +44,8 @@ workflows:
             CODE_SIGN_IDENTITY="Apple Distribution" \
             PROVISIONING_PROFILE_SPECIFIER="DataCenter Designs App Store Distribution" \
             SKIP_INSTALL=NO \
-            SDKROOT=iphoneos
+            SDKROOT=iphoneos \
+            INSTALL_PATH=/Applications
       - name: Export IPA
         script: |
           xcodebuild \
