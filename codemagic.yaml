@@ -27,21 +27,21 @@ workflows:
             -scheme "$XCODE_SCHEME" \
             -configuration Release \
             -archivePath build/DataCenterDesigns.xcarchive \
+            -sdk iphoneos \
             archive \
             CODE_SIGN_STYLE=Manual \
             DEVELOPMENT_TEAM=$CM_TEAM_ID \
             CODE_SIGN_IDENTITY="Apple Distribution" \
             PROVISIONING_PROFILE_SPECIFIER="DataCenter Designs App Store Distribution" \
             SKIP_INSTALL=NO \
-            -allowProvisioningUpdates
+            SDKROOT=iphoneos
       - name: Export IPA
         script: |
           xcodebuild \
             -exportArchive \
             -archivePath build/DataCenterDesigns.xcarchive \
             -exportOptionsPlist exportOptions.plist \
-            -exportPath build/ipa \
-            -allowProvisioningUpdates
+            -exportPath build/ipa
     artifacts:
       - build/ipa/*.ipa
       - /tmp/xcodebuild_logs/*.log
@@ -51,3 +51,4 @@ workflows:
         submit_to_testflight: true
         beta_groups:
           - External Testers
+
