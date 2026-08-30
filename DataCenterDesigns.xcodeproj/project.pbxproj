@@ -45,6 +45,14 @@
 		BB00000100000000000000BB /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (BB00000100000000000000D1 /* Assets.xcassets in Resources */); runOnlyForDeploymentPostprocessing = 0; };
 /* End PBXResourcesBuildPhase section */
 /* Begin PBXSourcesBuildPhase section */
+		BB00000100000000000000BA /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (
+			BB00000100000000000000CA /* DataCenterDesignsApp.swift in Sources */,
+			BB00000100000000000000CB /* ContentView.swift in Sources */,
+			BB00000100000000000000CD /* DesignsView.swift in Sources */,
+			BB00000100000000000000CE /* FeaturedView.swift in Sources */,
+			BB00000100000000000000CF /* ShopView.swift in Sources */,
+			BB00000100000000000000D0 /* AboutView.swift in Sources */,
+		); runOnlyForDeploymentPostprocessing = 0; };
 /* End PBXSourcesBuildPhase section */
 /* Begin XCBuildConfiguration section */
 		BB00000100000000000000EA /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; CLANG_ENABLE_OBJC_ARC = YES; DEBUG_INFORMATION_FORMAT = dwarf; GCC_PREPROCESSOR_DEFINITIONS = ("DEBUG=1", "$(inherited)"); SDKROOT = iphoneos; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; }; name = Debug; };
@@ -59,3 +67,4 @@
 	};
 	rootObject = BB000001000000000000001A /* Project object */;
 }
+
